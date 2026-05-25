@@ -198,9 +198,3 @@ Runs production server.
 This project currently uses mock blockchain data and simulated transactions for frontend development and UI testing purposes.
 
 The architecture is designed so mock data can easily be replaced with real smart contract interactions using Wagmi/Viem hooks.
-
----
-
-# License
-
-MIT
